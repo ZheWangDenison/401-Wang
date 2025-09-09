@@ -1,7 +1,7 @@
-# DA401 Capstone Project - [Your Name]
+# DA401 Capstone Project - [Zhe Wang]
 
 ## Project Title
-(Write a clear, descriptive title for your project.)
+401 Project Management
 
 ## Research Question
 What question are you trying to answer?
